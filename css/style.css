@@ -76,6 +76,12 @@ h2 {
   color: #38bdf8;
 }
 
+.box.contact-box {
+  max-width: 500px;
+  margin: 20px auto;
+  text-align: center;
+}
+
 /* ===== Responsive design ===== */
 @media (max-width: 600px) {
   h1 {
